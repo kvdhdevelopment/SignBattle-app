@@ -1,4 +1,4 @@
-﻿# Sign Battle
+# Sign Battle
 
 **SEE IT. SIGN IT. GUESS IT.**
 
@@ -21,7 +21,7 @@ Uitleg, installatie en de spelregels: **https://kvdhdevelopment.github.io/signba
 ## Bron van de gebaren
 
 De gebarenfilmpjes komen uit het Online Gebarenwoordenboek van het
-[Nederlands Gebarencentrum](https://www.gebarencentrum.nl), en worden met toestemming gebruikt.
+[Nederlands Gebarencentrum](https://www.gebarencentrum.nl).
 
 ---
 Deze repository bevat alleen de releases van de app.
