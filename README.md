@@ -16,7 +16,8 @@ Uitleg, installatie en de spelregels: **https://kvdhdevelopment.github.io/signba
 
 1. Open de link hierboven op je telefoon en download `SignBattle.apk`.
 2. Open het bestand. Android vraagt of je apps uit deze bron wilt toestaan: kies **Toestaan**.
-3. Tik op **Installeren**. Klaar! De app werkt daarna helemaal offline.
+3. Tik op **Installeren**. Klaar! Spelen kan daarna helemaal offline;
+   alleen het 🔍 woordenboek (alle gebaren van het Gebarencentrum opzoeken) heeft internet nodig.
 
 ## Bron van de gebaren
 
